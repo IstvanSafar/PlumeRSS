@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:16:16Z",
+  "updated": "2026-12-04T04:52:47Z",
   "categories": [
     {
       "id": "HU_news",
@@ -66,7 +66,7 @@
           "title": "Orosz Hírek",
           "description": "Oroszország hírei magyarul. Tartalomszolgáltató partnerünk a Ruptly",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nW088iWpaH7-Dteda-MpPeDWCA4Tlr6K5TB0kYTlS6eg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 7450,
+          "subscribers": 7460,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKLQn_xAD6-hfHvc9nR4xLA"
         },
         {
@@ -94,12 +94,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs79hT5oifTehKExLA5CUvA"
         },
         {
-          "id": "UCU-Dv0tbldKOeuZukDAzqpg",
-          "title": "Le Mans hírek",
-          "description": "Az Eurosport Le Mans, WEC és sportautó témákkal foglalkozó Youtube-csatornája. Hallgasd meg a Le Mans Podcast legfrisseb",
-          "thumbnail": "https://yt3.ggpht.com/qJuWxvdkGPmY8eynzCm534wug0_uiXpUTACnT1L3SB0TdX6Hgr6ker2MyCYUbnw5x4_ionS4ECU=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2140,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCU-Dv0tbldKOeuZukDAzqpg"
+          "id": "UCOaNwbYsoYnWMPrKaTV86FA",
+          "title": "Beregi Hírek",
+          "description": "BeregiHirek.hu - A Beregből, a Beregért, a Bereg szívéből!",
+          "thumbnail": "https://yt3.ggpht.com/4_NP7LtmagBw_FAsguXCUpQyzk7PSGiWlZvxWd5oVzqOyYqEYQrQ4ibuwMIDfpKqQlix66FJ=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1600,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOaNwbYsoYnWMPrKaTV86FA"
         }
       ]
     },
@@ -108,28 +108,12 @@
       "label": "🇭🇺 Magyar tech",
       "channels": [
         {
-          "id": "UCAA4EV4denSMDNMvUxDV82A",
-          "title": "Tech2.hu",
-          "description": "Hogy miért van a 2-es a Tech2 nevében? Azt senki nem tudja, de ha érdekelnek az okostelefonok, tabletek, laptopok és az ",
-          "thumbnail": "https://yt3.ggpht.com/_aAFw83jff8uGJkVCQ_ngayJxOZsTZYVG6m8791aIdxs0L94G3OiggWHiR-HuynRIxxD4FM-GNg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 338000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCAA4EV4denSMDNMvUxDV82A"
-        },
-        {
           "id": "UCJ_T_06K-8azST8C_YQHh7w",
           "title": "Adam's Garage",
           "description": "Autós tartalom",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l8JPampfc1xH0ggPyrnSpzI_n3FnKLImbKdzpiqUKhSA=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 693,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ_T_06K-8azST8C_YQHh7w"
-        },
-        {
-          "id": "UCzGX-lUClOm9l2--z7vLAbw",
-          "title": "TechTesok",
-          "description": "Üdvözlök mindenkit! Ezt a YouTube csatornát ketten vezessük, Levente és én, Attika! ",
-          "thumbnail": "https://yt3.ggpht.com/Bly97JooUj1HHHRdc2lvST3VZRYSO2GOh--ANPX5o6o56PqwPBeMGsF06F5l37grmumfJVGB3A=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 131,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCzGX-lUClOm9l2--z7vLAbw"
         },
         {
           "id": "UCA8bstKWX9zKMorFHgikFSQ",
@@ -174,7 +158,7 @@
           "title": "Turbó Érettségi",
           "description": "Érettségi 26/27? Nálunk ez nem szenvedés, hanem egy jó szokás - napi pár perc, telefonon, és megy magától.\n\n100+ kidolgo",
           "thumbnail": "https://yt3.ggpht.com/e2YqmrqCJfR3gAN3jGJuAcfeOw6h8Xla9wC3v0GPPV7DHmY-EgTBe_-L3pQDrremHURj1yFHUA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 319,
+          "subscribers": 323,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCURdTee7_-nW6fAtakAhiFg"
         },
         {
@@ -198,7 +182,7 @@
           "title": "Paulus Alapítvány",
           "description": "",
           "thumbnail": "https://yt3.ggpht.com/FFJg-zd6ZqYoSHLOQ4ZoLiFz8ZaIHFcESWB8AusLO48-9oI-AhLmX3hGm7o-98fGOgFLPYSx=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 24,
+          "subscribers": 25,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0njrm3RRU-PyUA5WfAFMlg"
         }
       ]
@@ -224,6 +208,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeY0bbntWzzVIaj2z3QigXg"
         },
         {
+          "id": "UC8p1vwvWtl6T73JiExfWs1g",
+          "title": "CBS News",
+          "description": "CBS News is a trusted source for the latest in politics, U.S. and world news. The network is home to award-winning broad",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_niBFv49gSx4rr1afMZU_Pv7SeuPKO2SMHvv0Ar7OKxM4o=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 7140000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC8p1vwvWtl6T73JiExfWs1g"
+        },
+        {
           "id": "UCknLrEdhRCp1aegoMqRaCZg",
           "title": "DW News",
           "description": "Journalism that’s Made for Minds. Follow us for global news and analysis from the heart of Europe. DW News delivers the ",
@@ -246,14 +238,6 @@
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n_QTJ5-GLGnftQFkb7Kp36W2eBH3H-7ZqTQxzFkkqGrIE=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 3710000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg"
-        },
-        {
-          "id": "UC0CbUVRC1d1RvunYbp3w2qQ",
-          "title": "Lahore News HD",
-          "description": "Welcome to the Official YouTube Channel of Lahore News HD by Dunya Media Group!\n\nStay informed with the latest news, bre",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l_OtL7hx23HAh4sLCulRWKXd0VdYHhCV7Ov-eCRL_vKd4=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2650000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0CbUVRC1d1RvunYbp3w2qQ"
         },
         {
           "id": "UCKZGcrxRAhdUi58Mdr565mw",
@@ -296,12 +280,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJD2Br_xC-3vY4nkJ9YPYDA"
         },
         {
-          "id": "UCoe5u1Hr0tHkJVzgsiKoMJg",
-          "title": "WTVC NewsChannel 9",
-          "description": "WTVC NewsChannel 9 is an ABC news affiliate in Chattanooga, Tennessee.",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k_Sy4MbMvdwDfGc1fW-umpsUeijNm0ogSMS6E78d5Yfg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 119000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCoe5u1Hr0tHkJVzgsiKoMJg"
+          "id": "UCKLmgzKsC6CHcFWVw8lOjbw",
+          "title": "newnews",
+          "description": "",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mwrpR63etfHM9YlqM42pg8ZDUfGlRkGaxqwWESYLx0=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 37500,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKLmgzKsC6CHcFWVw8lOjbw"
         }
       ]
     },
@@ -374,20 +358,20 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCORX3Cl7ByidjEgzSCgv9Yw"
         },
         {
+          "id": "UCrIqYP0lBVMxbX9mbRs6Avw",
+          "title": "Technology Channel",
+          "description": "❤️ नमस्कार !!! तपाइलाई Technology Channel मा स्वागत छ |❤️ \n\nयो Channel मा तपाइले  नेपाली भाषामा AI को बारेमा  जानकारी पा",
+          "thumbnail": "https://yt3.ggpht.com/3uSJUSUi0XfkKK_MRW9SO6KKfNvxwfj6BiFBL9J5FiRhJ2NQgiIS_vuwldjPzmzuwaY4Nd02=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 307000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrIqYP0lBVMxbX9mbRs6Avw"
+        },
+        {
           "id": "UCa962e5dqRMO1nUldwaaRMw",
           "title": "Tailosive Tech",
           "description": "I like when tech just works ",
           "thumbnail": "https://yt3.ggpht.com/OU6Z-QUiQtNiG0Xv0ZrHA26OjCYFd-3zTKBXg8P8sE69jsuuX5xBiJLm2pTNdVNRXoYrfM-Ax1M=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 267000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCa962e5dqRMO1nUldwaaRMw"
-        },
-        {
-          "id": "UC7FWqacDz5A5bhbjxXbRN2Q",
-          "title": "Technology Trends",
-          "description": "I thought I would make a tech channel, but surprisingly, everyone who subscribed to this channel they loves motorcycles,",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kkCLzMZXSwHndL9Fpk6kpBYyhdLONrdys9zkuyKGR0aQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 183000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7FWqacDz5A5bhbjxXbRN2Q"
         },
         {
           "id": "UCRcXSj3fWLkzux7bnza8fnA",
@@ -411,6 +395,22 @@
       "id": "EN_science",
       "label": "🔬 Science",
       "channels": [
+        {
+          "id": "UCACU6FM4RgOgX0IHB7dudFA",
+          "title": "Science and fun",
+          "description": "Welcome !\nThis channel is all about science and its applications. We will explain the fundamentals of science in the eas",
+          "thumbnail": "https://yt3.ggpht.com/eQCUjgm7V8GIu1rLgsUSb9KgHK-K0v-5D84F7W1yWF_t5zeHM4imQIHhyhu7O-2LQ43hmDp7Bds=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 10100000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCACU6FM4RgOgX0IHB7dudFA"
+        },
+        {
+          "id": "UCO9J_QXxyUAhBVjI2mR5o9g",
+          "title": "National Science Teaching Association",
+          "description": "The National Science Teaching Association is the largest organization in the world dedicated to science education. As a ",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_noHHWeSK-X57H8gaAknD7iZKupxOJWJRjY9VO-nIUxevs=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 43300,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO9J_QXxyUAhBVjI2mR5o9g"
+        },
         {
           "id": "UC6dyNTnSopdgye2gQBVSNVg",
           "title": "Smithsonian Science Education Center (SSEC)",
@@ -476,28 +476,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWWBTWctBz5_LjvA3GpT41g"
         },
         {
-          "id": "UCH_itr1-NZ1lIZ5yiIb9xVw",
-          "title": "Sustainability Science Education",
-          "description": "We believe that attaining a sustainable future can be achieved one classroom at a time by informed and dedicated teacher",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nVsTd7f8p0xRBVuFC6LHB61KOHh4lRdrDGkaVn1vyQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2190,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCH_itr1-NZ1lIZ5yiIb9xVw"
-        },
-        {
           "id": "UCYXkKDog0Ahpc3p__6iFk4w",
           "title": "Marine Mammals science education",
           "description": "",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mu61-9yjl2yl2kqj2nvuBL0lClbHoMHZNTjED8ZoZxCA=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 304,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYXkKDog0Ahpc3p__6iFk4w"
-        },
-        {
-          "id": "UCGBYfOS6V5GyOFfSXkSXuSQ",
-          "title": "STEPWISE Science Education",
-          "description": "STEPWISE (Science & Technology Education Promoting Wellbeing for Individuals, Societies & Environments) is an educationa",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m_bHKdeGAW8rVYuN126ftJamM-AIbjOT0MsBJZs9u3NqU=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 98,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCGBYfOS6V5GyOFfSXkSXuSQ"
         },
         {
           "id": "UCasXRb1_kVzEY9Jprjz-b3w",
@@ -513,6 +497,14 @@
       "id": "EN_gaming",
       "label": "🎮 Gaming",
       "channels": [
+        {
+          "id": "UC7_YxT-KID8kRbqZo7MyscQ",
+          "title": "Markiplier",
+          "description": "Hi, I'm Markiplier. I make videos. \n\nFrom quality content to meme-able garbage, from scary games to full-on interactive ",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nfDvwu14-iN5YZcaLIomwno1_3oFcYTmG5_kn7SMj_nec=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 39000000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7_YxT-KID8kRbqZo7MyscQ"
+        },
         {
           "id": "UCKqH_9mk1waLgBiL2vT5b9g",
           "title": "VanossGaming",
@@ -530,28 +522,20 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChXi_PlJkRMPYFQBOJ3MpxA"
         },
         {
-          "id": "UCto7D1L-MiRoOziCXK9uT5Q",
-          "title": "Let's Game It Out",
-          "description": "A gaming let's play channel by some guy named Josh who makes fun-loving videos filled with joy and sarcasm.\n\nFor busines",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nRBG_p61vExRtIGDam4OcTadOi1xwsoZX9sImEJk9f76Y=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 6560000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCto7D1L-MiRoOziCXK9uT5Q"
+          "id": "UCo_IB5145EVNcf8hw1Kku7w",
+          "title": "The Game Theorists",
+          "description": "Hello Internet! Welcome to GAME THEORY! If you’re like us, then you’ve probably wondered about the secrets hidden in you",
+          "thumbnail": "https://yt3.ggpht.com/gAJD51t1xvjXeUfbG2UfDFvrAYGrku5Wsh0S5IwVfCaDUBVV8F9FOGJ8XMLo_nXKVez08QPPxw=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 19600000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo_IB5145EVNcf8hw1Kku7w"
         },
         {
-          "id": "UCfNGT03h99S3zLbyUD9FMuQ",
-          "title": "MrBeast Gaming en Español",
-          "description": "MrBeast Gaming en Español - SUSCRIBETE O YA VERÁS\n\n\nTraducción Oficial al español de @MrBeast\n",
-          "thumbnail": "https://yt3.ggpht.com/1ZL6Rj7B7qOJkfeAAIbR5PGLtlbNqpjyh8-yYXyGHitAlMfScokulqUyiZZKaKAPkSegvXeU=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 5670000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCfNGT03h99S3zLbyUD9FMuQ"
-        },
-        {
-          "id": "UCY-_QmcW09PHAImgVnKxU2g",
-          "title": "SQUEEZIE GAMING",
-          "description": "En live sur ma chaîne Twitch chaque Mercredi de 20h à 00h, et au moins 2 best-of chaque semaine !",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l-ESH8m7C40T6fgPcqDsk3Yg_dnV5mcCSJVgm1njvjjDs=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 5110000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCY-_QmcW09PHAImgVnKxU2g"
+          "id": "UCJZam2u1G0syq3kyqrCXrNw",
+          "title": "PrestonPlayz",
+          "description": "🔥 Fueled by fun, family, and faith! We're building something special here: a community where we can game, grow, and enjo",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lsdcmmUcwdYIBXTz4H3bae3QalHQcbCHg9aJs6ve4HZZM=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 18000000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJZam2u1G0syq3kyqrCXrNw"
         },
         {
           "id": "UC6zzlBIwNS9GJZZ3rBx_WhQ",
@@ -562,19 +546,11 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6zzlBIwNS9GJZZ3rBx_WhQ"
         },
         {
-          "id": "UCcj5uTX8Z1xGB0pGm_X52XQ",
-          "title": "Gamster Gaming",
-          "description": "Hola Soy Gamster, streamer que le gusta bailar y hacer tonterías en los juegos\n",
-          "thumbnail": "https://yt3.ggpht.com/qm5hp403nfOqTe1ok8P1jgyKGufmFnJhwg2KgBTyMI49DhbLses4D3sc-yW87cVAZfdm4Z9f=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1940000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcj5uTX8Z1xGB0pGm_X52XQ"
-        },
-        {
           "id": "UCo0NaLsgPT6JrQLQGecpMyw",
           "title": "G for Gaming",
           "description": "hey friends :) \nwelcome to our GAMiNG CHANNEL!!\n\ni'm Adley if you didn't know.. i make fun videos with my family on my m",
           "thumbnail": "https://yt3.ggpht.com/-KsxucaRVU1rQ-LnmEgUz1Lk_jcT2gV2KY-xNXcd5ZJfCaOerd3h-cZMTBZv_4FS4lIhdNasag=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1640000,
+          "subscribers": 1650000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo0NaLsgPT6JrQLQGecpMyw"
         },
         {
@@ -590,24 +566,32 @@
           "title": "Stay Wild Gaming",
           "description": "SUBSCRIBE FOR FREE CEREAL!\n\nBusiness Inquires: biz@staywild.co\n",
           "thumbnail": "https://yt3.ggpht.com/5BMHZi-nN5Tym4y4hVN7PxN7N9h2VLJExn9pKdoWK1r4eVPuS41v8ZSQ2iq-tzaZoi21HRpV=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 996000,
+          "subscribers": 997000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQaHAfz9GqhaKeBvRwnjUQA"
+        },
+        {
+          "id": "UCiLTIbCYFkXhxldNzew_LMA",
+          "title": "Outright Games",
+          "description": "We at Outright Games have published over 40 games across all platforms since 2016. We are proud that an Outright Games t",
+          "thumbnail": "https://yt3.ggpht.com/D4RhLiltX6sbi3AgvBPkz2pAt9l-AkrL5M4r6206pg6G_IZBqNVX8aqoWbiUleNuesL0E1TMtg=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 791000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCiLTIbCYFkXhxldNzew_LMA"
+        },
+        {
+          "id": "UCc0NYEx8EwGNw0czQTv0GFw",
+          "title": "Mitsuha Gaming",
+          "description": "WORK IN PROGRESS 🔜\n\nBusiness mail : mitsuislive1905@gmail.com\n",
+          "thumbnail": "https://yt3.ggpht.com/mdtRNtUWwbjf8w0ZAUAAbKgT4TS4wPGsnITuajhucZF9aR4jBeKBTWMQqiN-izOCCOy3N95oe6U=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 140000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc0NYEx8EwGNw0czQTv0GFw"
         },
         {
           "id": "UCN7z0S0GJCcfdJlLCXPedsQ",
           "title": "Telluride Bush Gaming",
           "description": "Sas, Mook, & Jerry are building a Call of Duty Challenger's team and documenting the process along the way. ",
           "thumbnail": "https://yt3.ggpht.com/3zAL1ZqMAOyxPoTaWiqtmTHQ_RGUj4uonDFzKuOMnhKRcmis9XjbXQ_jER6JtN2g0uXvqYeejn8=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 48500,
+          "subscribers": 48600,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN7z0S0GJCcfdJlLCXPedsQ"
-        },
-        {
-          "id": "UCy2TXmTRM0jwJcXHpwrUn0g",
-          "title": "Ghema Gaming",
-          "description": "SELAMAT DATANG DI GHEMA GAMING...\n\ndi sini kita bakal bahas tentang banyak game \nmulai dari Info Game Mobile Dan seputar",
-          "thumbnail": "https://yt3.ggpht.com/bwJ3Jn_iBabNCQDHVPkQQBqNJ4SutleukSCrHiJjYKw89edKPAyqvPZhxGTEYXlhkBs0yhg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 44300,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy2TXmTRM0jwJcXHpwrUn0g"
         }
       ]
     },
@@ -660,7 +644,7 @@
           "title": "Financial Education",
           "description": "My name is Jeremy Lefebvre and I created the Financial Education Channel as somewhere people from all backgrounds, count",
           "thumbnail": "https://yt3.ggpht.com/-WVSshxJrXObjmEVHsy-eTWgfX_oNT1iFyBDiDzgXjJXTrZFas98K9cIogV0r50ILADxiG7wSQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 956000,
+          "subscribers": 955000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCnMn36GT_H0X-w5_ckLtlgQ"
         },
         {
@@ -684,7 +668,7 @@
           "title": "Future Investing",
           "description": "I am a 29-year-old tech fanatic who loves covering stocks in AI, tech & finance. Say hello in the comments!\n",
           "thumbnail": "https://yt3.ggpht.com/wtrUc2rkIKHs7KQ64Fj5mNkhw4nxSX1VOv6fcQbJUC9gA9DYmoU_xGWksxR9JkR-A6HAhJLBGQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 87400,
+          "subscribers": 87500,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCvWx0-NX-9qVLCSW9yjdX-g"
         },
         {
@@ -692,7 +676,7 @@
           "title": "Investing Uncomplicated",
           "description": "Welcome to Investing Uncomplicated – where the everyday person becomes the everyday investor.\n\nIf you’ve ever felt like ",
           "thumbnail": "https://yt3.ggpht.com/7_s9uqh63683InVcPVSmfiT3XMM8H-VH1xOxa75C6Hk1EXRZQ9eWs7crme8dEL8i50j6ZWERow=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 80700,
+          "subscribers": 80800,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp9okfQXIf4Ttr-ZIa4IlXw"
         },
         {
@@ -708,7 +692,7 @@
           "title": "Invest Finance",
           "description": "",
           "thumbnail": "https://yt3.ggpht.com/rmIUvwj8i9m39k1m_eFhFHsV5dZ4GpZ-grt42zPDCPFngMEqG56Zph-tMXTTjR-dZr8B82w9JA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 887,
+          "subscribers": 890,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy6SA_uWagd1x7-jsgXvFKA"
         }
       ]
