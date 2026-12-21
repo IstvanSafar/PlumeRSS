@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:48:54Z",
+  "updated": "2026-12-21T11:19:58Z",
   "categories": [
     {
       "id": "HU_news",
@@ -22,28 +22,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqYw-CTd1dU2yGI71sEyqNw"
         },
         {
-          "id": "UCtFQDgA8J8_iiwc5-KoAQlg",
-          "title": "ANI News",
-          "description": "Welcome to official channel of ANI.\nPowered by South Asia's leading news agency, ANI News on YouTube brings you the late",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nRr7mD2IErBF5THzE6wtYf21G2MFpYgwwLfnz0zf2cmVA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 9890000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtFQDgA8J8_iiwc5-KoAQlg"
-        },
-        {
-          "id": "UC376n347Ob5Lwzq2WGzF1AA",
-          "title": "SBT News",
-          "description": "O FATO COMO ELE É. \n\nNotícias e análises do Brasil e do Mundo 24 horas por dia. Acompanhe o SBT News nas TVs por assinat",
-          "thumbnail": "https://yt3.ggpht.com/3_uPF3ufjORBgR9Ii_4XoSw92CeIWI2FabiuH-kXT321ykNrWC0bmpdsmm7bdzlynDiX3Qx2ZQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 8350000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC376n347Ob5Lwzq2WGzF1AA"
-        },
-        {
-          "id": "UCM-1sd-cXSuCsfWp8QMY_OQ",
-          "title": "Telex․hu",
-          "description": "Ez a Telex.hu internetes újság videócsatornája, ahol híreket, elemzéseket, portrékat, riportokat, emberkísérleteket talá",
-          "thumbnail": "https://yt3.ggpht.com/IoNX0mIrAhc7vGKSVR9TBlsiuC_GAtDUPzxpdg4t_cDZ0hTlPkH_d90h1DtJknvGLELU2ahHy-M=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 470000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCM-1sd-cXSuCsfWp8QMY_OQ"
+          "id": "UCqZ3is1Z4ck-I0ObYFw8OEQ",
+          "title": "ข่าวช่องวัน - one news",
+          "description": "สำนักข่าววันนิวส์ เชื่อมั่นในข่าว มั่นใจวันนิวส์\n",
+          "thumbnail": "https://yt3.ggpht.com/PJiWJscQmmWg2QKCEZPr-NRCEO6FNDTRchAr761-kwfc_ouMC_xNcNsOlmobsyzoWBWGPbql=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 4800000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqZ3is1Z4ck-I0ObYFw8OEQ"
         },
         {
           "id": "UCHJ8gW2vKH5R3VohymtBCrQ",
@@ -58,7 +42,7 @@
           "title": "RTL Hírek",
           "description": "Az RTL Hírek hivatalos YouTube-csatornája: napi Híradó-riportok, exkluzív interjúk és terepi tartalmak a magyar közéletb",
           "thumbnail": "https://yt3.ggpht.com/UKmOUDKYarwVl8QX8MFkBNSdB4rZpwH2g-Yd3NSSDF3-8mzzAhAsyC9psYHFxjbFxwsyC-oZ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 27900,
+          "subscribers": 28100,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHd7a3FbnCbCGrmQ4uNPXdQ"
         },
         {
@@ -86,6 +70,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrfzrjfZP9Dv5G2WQmdQDoQ"
         },
         {
+          "id": "UCdPrw8kMphGFLuAgdABNjgw",
+          "title": "KecsUP Hírek",
+          "description": "Üdvözlünk a KecsUP Hírek YouTube csatornáján! 🎥📰\n\nItt első kézből értesülhetsz a legfrissebb hírekről, izgalmas riportok",
+          "thumbnail": "https://yt3.ggpht.com/fLsArWefgQo5YwyTQRcF9vfTc169JeF0yvTwo0zpZrzgxqXiI1HpvOz310Kw2BYrxefUWCL6=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 5040,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdPrw8kMphGFLuAgdABNjgw"
+        },
+        {
           "id": "UCs79hT5oifTehKExLA5CUvA",
           "title": "Alap Hírek",
           "description": "Képben lenni? - Alap.",
@@ -94,12 +86,20 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCs79hT5oifTehKExLA5CUvA"
         },
         {
-          "id": "UCR5bAXzF-hO7H1VDToTKXQA",
-          "title": "Dunakanyar Hírek",
-          "description": "",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lzraBul1I5splpFccrlwpC5xFKgkI8ewB82ZLyiWnqkJs=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1380,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCR5bAXzF-hO7H1VDToTKXQA"
+          "id": "UCU-Dv0tbldKOeuZukDAzqpg",
+          "title": "Le Mans hírek",
+          "description": "Az Eurosport Le Mans, WEC és sportautó témákkal foglalkozó Youtube-csatornája. Hallgasd meg a Le Mans Podcast legfrisseb",
+          "thumbnail": "https://yt3.ggpht.com/qJuWxvdkGPmY8eynzCm534wug0_uiXpUTACnT1L3SB0TdX6Hgr6ker2MyCYUbnw5x4_ionS4ECU=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 2150,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCU-Dv0tbldKOeuZukDAzqpg"
+        },
+        {
+          "id": "UCQgR0u-tcrjGMqGusXkvjAQ",
+          "title": "TSN – Hírek",
+          "description": "Friss hírek a nagyvilágból – magyarul, gyorsan és közérthetően.\n\nCsatornánkon bemutatjuk a világ legfontosabb eseményeit",
+          "thumbnail": "https://yt3.ggpht.com/gRSs9G39-1vH3_0x3R1RCiNbOUudVDe5I-psXQfJW7sHFBu2RB0_gGppPpmezvhBQu9l99TwHg=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 869,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQgR0u-tcrjGMqGusXkvjAQ"
         }
       ]
     },
@@ -192,14 +192,6 @@
           "thumbnail": "https://yt3.ggpht.com/FFJg-zd6ZqYoSHLOQ4ZoLiFz8ZaIHFcESWB8AusLO48-9oI-AhLmX3hGm7o-98fGOgFLPYSx=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 25,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0njrm3RRU-PyUA5WfAFMlg"
-        },
-        {
-          "id": "UCN6sCErZ7e6ezwNpw0hHfGg",
-          "title": "Digitális Zeneoktatás",
-          "description": "Projekt: SAP\nKészítette: Dr. Suki András\n",
-          "thumbnail": "https://yt3.ggpht.com/HmwVnRgT5TBJIWFExa2P2WwmksxSHGUWRUCVm3Mymm3twrJdBLvpnXm-TkvKwbR64FlzBLVm=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 7,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN6sCErZ7e6ezwNpw0hHfGg"
         }
       ]
     },
@@ -207,6 +199,14 @@
       "id": "EN_news",
       "label": "📰 News",
       "channels": [
+        {
+          "id": "UCNye-wNBqNL5ZzHSJj3l8Bg",
+          "title": "Al Jazeera English",
+          "description": "#AlJazeeraEnglish, we focus on people and events that affect people's lives. We bring topics to light that often go unde",
+          "thumbnail": "https://yt3.ggpht.com/XsTga3Nsfc1E6ZgC6HfHfzTG_3zhuZleOnsKxSK2aILMjwkkIm-0vdALFaU-yt0Lw07iLtbSifk=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 18400000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNye-wNBqNL5ZzHSJj3l8Bg"
+        },
         {
           "id": "UCXIJgqnII2ZOINSWNOGFThA",
           "title": "Fox News",
@@ -246,14 +246,6 @@
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n_QTJ5-GLGnftQFkb7Kp36W2eBH3H-7ZqTQxzFkkqGrIE=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 3720000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg"
-        },
-        {
-          "id": "UC0CbUVRC1d1RvunYbp3w2qQ",
-          "title": "Lahore News HD",
-          "description": "Welcome to the Official YouTube Channel of Lahore News HD by Dunya Media Group!\n\nStay informed with the latest news, bre",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l_OtL7hx23HAh4sLCulRWKXd0VdYHhCV7Ov-eCRL_vKd4=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2650000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0CbUVRC1d1RvunYbp3w2qQ"
         },
         {
           "id": "UCKZGcrxRAhdUi58Mdr565mw",
@@ -484,20 +476,20 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCWWBTWctBz5_LjvA3GpT41g"
         },
         {
+          "id": "UCO_Q2ATx4Jojx_GmJZUa9WA",
+          "title": "BAC SCIENCE EDUCATION CONSULTANTS",
+          "description": "Provides coaching, video lessons, online teaching, counselling and guidance, career guidance and many more educational s",
+          "thumbnail": "https://yt3.ggpht.com/B4IbOmXZ2yPtBSeOGudqMB6jXnhambaHL_hRKgfptUwT9T0bVMZM3xyTMDE8MRTj-wS5tsLqrw=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1360,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCO_Q2ATx4Jojx_GmJZUa9WA"
+        },
+        {
           "id": "UCYDeVqnWJimN6BtnbPkqdCQ",
           "title": "PURE SCIENCE EDUCATION (PURE SCIENCE)",
           "description": "I am a qualified Chemistry teacher for over 19 years specialising in GCSE and A Level Chemistry. I have a medical backgr",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nWRgDDrAvDdvUwzIxl4S_yMyTIg5AGRxoJKA8lQXtWbA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 981,
+          "subscribers": 982,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYDeVqnWJimN6BtnbPkqdCQ"
-        },
-        {
-          "id": "UCYXkKDog0Ahpc3p__6iFk4w",
-          "title": "Marine Mammals science education",
-          "description": "",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mu61-9yjl2yl2kqj2nvuBL0lClbHoMHZNTjED8ZoZxCA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 304,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYXkKDog0Ahpc3p__6iFk4w"
         },
         {
           "id": "UCasXRb1_kVzEY9Jprjz-b3w",
@@ -518,7 +510,7 @@
           "title": "MrBeast Gaming",
           "description": "New MrBeast or MrBeast Gaming video every single Saturday at noon eastern time!\n\nMrBeast Gaming - SUBSCRIBE OR ELSE",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 63800000,
+          "subscribers": 63900000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIPPMRA040LQr5QPyJEbmXA"
         },
         {
@@ -536,14 +528,6 @@
           "thumbnail": "https://yt3.ggpht.com/6CxmQBUXtU15YO_bFxay6s1SU5uBkOqvQx42oUn4R_OunwtuqDVXkasex5XektSG7U0rxaomEw=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 19700000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChXi_PlJkRMPYFQBOJ3MpxA"
-        },
-        {
-          "id": "UCemhZ2At2lgifTJLClGCz9A",
-          "title": "Royalty Gaming",
-          "description": "Welcome to the ROYALTY GAMING Youtube Channel. Join Ali and Ferran as they play Minecraft, Roblox, Fortnite, and so many",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_ljo_G4ifnCwRUP8cTwJnkH36YbF2WJhMpTVsmFVbRSXeo=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 7900000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCemhZ2At2lgifTJLClGCz9A"
         },
         {
           "id": "UC6zzlBIwNS9GJZZ3rBx_WhQ",
@@ -586,6 +570,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUYuhIresv9FcAakz3nUy7A"
         },
         {
+          "id": "UC-zjH-e5XBzMpy_VtwIGRxQ",
+          "title": "Arekkz Gaming",
+          "description": "Arekkz Gaming is a gaming YouTube channel dedicated to covering all games. Ran by two friends Paradise Central (Ben) and",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nL8S4aHMryNPXg0zOEWkklq2L0uqMuUPf_-De3MRWjKMg=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1540000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC-zjH-e5XBzMpy_VtwIGRxQ"
+        },
+        {
           "id": "UC135_IPK8XOEEdXdtcseR4w",
           "title": "CKN Gaming",
           "description": "Welcome to CKN Gaming .\nThis is the official CKN  channel where we will be playing our favorite games .",
@@ -594,20 +586,20 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC135_IPK8XOEEdXdtcseR4w"
         },
         {
+          "id": "UChMTNS2hewpHnDymgySdRxA",
+          "title": "ONE COIN GAMING",
+          "description": "",
+          "thumbnail": "https://yt3.ggpht.com/O_Ei2yCLKM0RqC8dWpixOrQDHSRiMnuFHjdIfbPPHePmJemC--lWMvQSpJ0QWPCGuXbdhfiv=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 244000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChMTNS2hewpHnDymgySdRxA"
+        },
+        {
           "id": "UCc0NYEx8EwGNw0czQTv0GFw",
           "title": "Mitsuha Gaming",
           "description": "WORK IN PROGRESS 🔜\n\nBusiness mail : mitsuislive1905@gmail.com\n",
           "thumbnail": "https://yt3.ggpht.com/mdtRNtUWwbjf8w0ZAUAAbKgT4TS4wPGsnITuajhucZF9aR4jBeKBTWMQqiN-izOCCOy3N95oe6U=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 142000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCc0NYEx8EwGNw0czQTv0GFw"
-        },
-        {
-          "id": "UCtaoFnQaC9Fnz0FH7hwFU2w",
-          "title": "Nagzz Games",
-          "description": "All my gaming challenges, Let's plays, speedruns, collabs and more.  Live on Twitch Monday - Friday",
-          "thumbnail": "https://yt3.ggpht.com/-Ef36z7zjSRzZkF0QlUSe-EGEkPa04cKgozXaCT6fscwlmn6miaSYY8FTdHerKJAHv2sMhFA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 26200,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtaoFnQaC9Fnz0FH7hwFU2w"
         }
       ]
     },
@@ -624,28 +616,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCV6KDgJskWaEckne5aPA0aQ"
         },
         {
-          "id": "UCT3EznhW_CNFcfOlyDNTLLw",
-          "title": "Minority Mindset",
-          "description": "What's up everybody? I am Jaspreet Singh.\n\nI'm the founder/Chief Executive Money Nerd at Briefs Media - https://www.brie",
-          "thumbnail": "https://yt3.ggpht.com/tSnLGoklYetoFmjku-JIpy-iUqYp1uLlkDURyHVROs3HCuWlSt6BkTy_kL7FO2fxoppNmz13ng=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2550000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCT3EznhW_CNFcfOlyDNTLLw"
-        },
-        {
           "id": "UCQpPo9BNwezg54N9hMFQp6Q",
           "title": "Nischa",
           "description": "I’m a former Investment Banker (with an accountancy qualification) and on this channel we explore all things personal fi",
           "thumbnail": "https://yt3.ggpht.com/UTzsuVUDKlGFKeO3ffJoqNnbUAEArzvf7bUaPNmNvRaOwSRJ7rLbvlthsI2rkcVEWHx5kkAoZm8=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 2290000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQpPo9BNwezg54N9hMFQp6Q"
-        },
-        {
-          "id": "UCL_v4tC26PvOFytV1_eEVSg",
-          "title": "Marko - WhiteBoard Finance",
-          "description": "My mission is to provide my viewers with actionable content that enables them to create financial wealth. My videos are ",
-          "thumbnail": "https://yt3.ggpht.com/h2F7mSJ7h7OyuL0ptZncQmEOwkNfFHAuVbhA7XhyTf7sukW7e_M9uZTGPlSMR6vNfYrvrF7H6g=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1030000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCL_v4tC26PvOFytV1_eEVSg"
         },
         {
           "id": "UCnMn36GT_H0X-w5_ckLtlgQ",
@@ -660,16 +636,16 @@
           "title": "Investing Simplified - Professor G",
           "description": "My goal is to set you up for success by making investing & personal finance much more simple!\n\nI was frustrated with my ",
           "thumbnail": "https://yt3.ggpht.com/iO7OIvwb-yyFEi6Dv0CBSwK39W4UIRGCDwMV2XxgTo94hhjtsy5-b7WyiiTg2rvPK4JGb2lvLg4=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 494000,
+          "subscribers": 495000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCr4XXQznhlgfzo4mwOgkF8w"
         },
         {
-          "id": "UCZ-J2m1AUSLnifUEKam5_dA",
-          "title": "Verified Investing",
-          "description": "Verified Investing is your daily home for institutional-grade market analysis — built for the every man, not just the pr",
-          "thumbnail": "https://yt3.ggpht.com/hYxL_iyEhbvYrVy7ETTywiKvxYyAWRVZJw5BUmI3-oZPlq-0mD2QwqUf6clMNgdnK_eocY8bOg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 145000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZ-J2m1AUSLnifUEKam5_dA"
+          "id": "UCXzNNA2ngRpRiWvyA7eGd6w",
+          "title": "Nick Invests",
+          "description": "I’m Nick, and I create easy-to-understand animated videos about personal finance, investing, passive income, and managin",
+          "thumbnail": "https://yt3.ggpht.com/uTXx1K3yFGSpo1hiIJsxD0C26mce7IF7hcLtP0rrixsTEiy_dlkT7yZJ4UP4f9bySno9ABN5lg=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 198000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXzNNA2ngRpRiWvyA7eGd6w"
         },
         {
           "id": "UCvWx0-NX-9qVLCSW9yjdX-g",
@@ -688,6 +664,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCp9okfQXIf4Ttr-ZIa4IlXw"
         },
         {
+          "id": "UCNeBCizpA1NbX7A9_ia6jYg",
+          "title": "Mike Jones Investing",
+          "description": "My name is Mike Jones and I created this channel to share financial and entertaining information about saving, investing",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n8WMl5wR0HUYgFrDP7GjVPbz1UennZMaJ2vNxjLmbvoQ=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 78600,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNeBCizpA1NbX7A9_ia6jYg"
+        },
+        {
           "id": "UChvlmVy6Q0a9uC1jRFRpp8Q",
           "title": "Brent Johnson Milkshakes Pod | Investing • Finance",
           "description": "The Dollar Milkshake Theory, an idea created by Brent Johnson of Santiago Capital to explain the role of the U.S. Dollar",
@@ -700,15 +684,23 @@
           "title": "Peak Financial Investing ",
           "description": "Are you tired of feeling like your investment advisor is not fully aligned with your interests? Are you looking for a mo",
           "thumbnail": "https://yt3.ggpht.com/0OrO5aIKXCmwNVznv1qjcw3IQnWqy_-1MYRnpZJ-lipdYa5INa8JW_YyUR3B84X0JdNFjHjO-ec=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 14000,
+          "subscribers": 14100,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCED-YOnHyI2LXJg3shRMx0w"
+        },
+        {
+          "id": "UCdowKIv5o3wDhpaOAx3FIZw",
+          "title": "Moementum Finance & Stock Investing",
+          "description": "Hi! I’m Moe, and on Moementum Finance, I share my journey from $0 to over $1.3 Million using simple, long-term investing",
+          "thumbnail": "https://yt3.ggpht.com/mQrRV9mU-tNl5ZQ4I4Kngu_vWpWarkKQD5-NomeuOzL0QjoYR0hZneW2mGkhrdbRhJ_bqkbz=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 10500,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCdowKIv5o3wDhpaOAx3FIZw"
         },
         {
           "id": "UC4N9YT9OHVVqs3MyNYMt5_g",
           "title": "US Finance & Investing For Beginners",
           "description": "I'm a long-term investor, trying to explain investing in a simple way.\n\nWelcome to US Finance & Investing for Beginners,",
           "thumbnail": "https://yt3.ggpht.com/daHmv8JgnjAIc7znVEZmOAqZZY1bYYPNyTS5B66W5TNGcu0K60twpXfNmccMFXP774TfsKbJ9A=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 23,
+          "subscribers": 24,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC4N9YT9OHVVqs3MyNYMt5_g"
         }
       ]
