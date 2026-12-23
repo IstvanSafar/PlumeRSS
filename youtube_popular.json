@@ -1,49 +1,25 @@
 {
-  "updated": "2026-12-22T10:53:55Z",
+  "updated": "2026-12-23T11:02:13Z",
   "categories": [
     {
       "id": "HU_news",
       "label": "🇭🇺 Magyar hírek",
       "channels": [
         {
-          "id": "UCqYw-CTd1dU2yGI71sEyqNw",
-          "title": "GMA News",
-          "description": "Welcome to the official YouTube channel of GMA News. Walang Kinikilingan. Walang Pinoprotektahan. Noon at Ngayon, Serbis",
-          "thumbnail": "https://yt3.ggpht.com/Gwe8ZHt5B2ZxijlgvtnALf1BPpzJQg8bK-IyB1iwe_OZEHy8Hwh0Q-FrRM5G46S132a451g3Cw=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 18300000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCqYw-CTd1dU2yGI71sEyqNw"
+          "id": "UCFQgi22Ht00CpaOQLtvZx2A",
+          "title": "ITV News",
+          "description": "ITV News has been providing trusted and impartial news for more than 60 years. On our YouTube channel you'll find the be",
+          "thumbnail": "https://yt3.ggpht.com/MqUCYjr6N-5EQbksVcE4Tro5p32JJgi5Hl8_O6yew2hhfXHPX1V4PJehYbxVoXDJwZzgAPgu=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 2290000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFQgi22Ht00CpaOQLtvZx2A"
         },
         {
-          "id": "UCM-1sd-cXSuCsfWp8QMY_OQ",
-          "title": "Telex․hu",
-          "description": "Ez a Telex.hu internetes újság videócsatornája, ahol híreket, elemzéseket, portrékat, riportokat, emberkísérleteket talá",
-          "thumbnail": "https://yt3.ggpht.com/IoNX0mIrAhc7vGKSVR9TBlsiuC_GAtDUPzxpdg4t_cDZ0hTlPkH_d90h1DtJknvGLELU2ahHy-M=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 470000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCM-1sd-cXSuCsfWp8QMY_OQ"
-        },
-        {
-          "id": "UCHJ8gW2vKH5R3VohymtBCrQ",
-          "title": "M1 - Híradó",
-          "description": "Az M1 a megújult közmédia napi aktuális csatornája. A hiteles, közérthető és sokoldalú tájékoztatás jegyében a Híradó el",
-          "thumbnail": "https://yt3.ggpht.com/kIRKfQe6lMq6Ylb5ckA7lH2hqWq-VITi6HuNnHX6yX3N-97UIfBv0_1WPHJ_Gj9l44aW2D18=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 233000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHJ8gW2vKH5R3VohymtBCrQ"
-        },
-        {
-          "id": "UCHd7a3FbnCbCGrmQ4uNPXdQ",
-          "title": "RTL Hírek",
-          "description": "Az RTL Hírek hivatalos YouTube-csatornája: napi Híradó-riportok, exkluzív interjúk és terepi tartalmak a magyar közéletb",
-          "thumbnail": "https://yt3.ggpht.com/UKmOUDKYarwVl8QX8MFkBNSdB4rZpwH2g-Yd3NSSDF3-8mzzAhAsyC9psYHFxjbFxwsyC-oZ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 28200,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCHd7a3FbnCbCGrmQ4uNPXdQ"
-        },
-        {
-          "id": "UCYZsw9bsZAAbpX3rsgGZleQ",
-          "title": "Ultrahang hírek ",
-          "description": "",
-          "thumbnail": "https://yt3.ggpht.com/MUPWiWdKZYVQs2uTuxEzho843Il2-9w5p1S3OEnlL7oIyNhKYBO55neMqzLMACfQ-n2KlcJV2Q=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 16200,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYZsw9bsZAAbpX3rsgGZleQ"
+          "id": "UCxQXcwZ1Ls0spDyHCpwUs4Q",
+          "title": "CBC News Nova Scotia",
+          "description": "Sharing stories that matter to Nova Scotians.\n\n",
+          "thumbnail": "https://yt3.ggpht.com/fJltjZ0ttaF9nkt-PF_DtLo7_IYjKMY6irB5emM423WACHSCW9EpWIByyXx7FztHOdW4aES3fJU=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 64400,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCxQXcwZ1Ls0spDyHCpwUs4Q"
         },
         {
           "id": "UCKLQn_xAD6-hfHvc9nR4xLA",
@@ -94,12 +70,36 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCU-Dv0tbldKOeuZukDAzqpg"
         },
         {
-          "id": "UCQgR0u-tcrjGMqGusXkvjAQ",
-          "title": "TSN – Hírek",
-          "description": "Friss hírek a nagyvilágból – magyarul, gyorsan és közérthetően.\n\nCsatornánkon bemutatjuk a világ legfontosabb eseményeit",
-          "thumbnail": "https://yt3.ggpht.com/gRSs9G39-1vH3_0x3R1RCiNbOUudVDe5I-psXQfJW7sHFBu2RB0_gGppPpmezvhBQu9l99TwHg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 877,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQgR0u-tcrjGMqGusXkvjAQ"
+          "id": "UCZIdIb_uc5i8dtIOVPaTvRQ",
+          "title": "Munkanélküli hírek",
+          "description": "Csak a legfontosabb híreket osztjuk meg veletek minden hónapba!!",
+          "thumbnail": "https://yt3.ggpht.com/7VrrGWgxpz5kh0GBQ-pFWb7Pb0wiOuWfmybxSZAP0qvxXn5_tq5QNicWfXqsrTn8O6jS5P6CEw=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1860,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCZIdIb_uc5i8dtIOVPaTvRQ"
+        },
+        {
+          "id": "UCOaNwbYsoYnWMPrKaTV86FA",
+          "title": "Beregi Hírek",
+          "description": "BeregiHirek.hu - A Beregből, a Beregért, a Bereg szívéből!",
+          "thumbnail": "https://yt3.ggpht.com/4_NP7LtmagBw_FAsguXCUpQyzk7PSGiWlZvxWd5oVzqOyYqEYQrQ4ibuwMIDfpKqQlix66FJ=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1610,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCOaNwbYsoYnWMPrKaTV86FA"
+        },
+        {
+          "id": "UCJ8pmiZxGBf5MoR22BW0_pQ",
+          "title": "Királyi Hírek",
+          "description": "Üdvözlünk a Királyi Hírek csatornán, ahol a brit királyi család legfrissebb eseményeit, királyi hagyományait, történelmi",
+          "thumbnail": "https://yt3.ggpht.com/n34PWWMP3PgmfRyjuKSeZqev5S-BdtZ5esIhdpFtI3cEWtKm8gH90q_ozebYSXshs0q3-vhJU0w=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1310,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJ8pmiZxGBf5MoR22BW0_pQ"
+        },
+        {
+          "id": "UCIzxoz226aeOx7je7Ea_jIw",
+          "title": "Lánycsóki Hírek",
+          "description": "",
+          "thumbnail": "https://yt3.ggpht.com/ViNH3xTDenXYyzwuH-3zGmrQHAaB0k2PfOkgHKMxATSUGLTs0fNu_XeWIEnoatmcMI_uP50_0A=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 372,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCIzxoz226aeOx7je7Ea_jIw"
         }
       ]
     },
@@ -200,6 +200,14 @@
       "label": "📰 News",
       "channels": [
         {
+          "id": "UCBi2mrWuNuyYy4gbM6fU18Q",
+          "title": "ABC News",
+          "description": "ABC News is your daily source for breaking national and world news, exclusive interviews and 24/7 live streaming coverag",
+          "thumbnail": "https://yt3.ggpht.com/GJ8V0NX6NddGh9bf4zED4tsjPjjBK2hdp5FWHMy09pV7sdSkkE3yEhCRSch4waEb9ZavyUrWfw=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 20000000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBi2mrWuNuyYy4gbM6fU18Q"
+        },
+        {
           "id": "UCXIJgqnII2ZOINSWNOGFThA",
           "title": "Fox News",
           "description": "FOX News Channel (FNC) is a 24-hour all-encompassing news service dedicated to delivering breaking news as well as polit",
@@ -232,28 +240,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCknLrEdhRCp1aegoMqRaCZg"
         },
         {
-          "id": "UCQfwfsi5VrQ8yKZ-UWmAEFg",
-          "title": "FRANCE 24 English",
-          "description": "Official FRANCE 24's YouTube channel, international news 24/7.\nWatch international video news from around the world !",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n_QTJ5-GLGnftQFkb7Kp36W2eBH3H-7ZqTQxzFkkqGrIE=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 3720000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQfwfsi5VrQ8yKZ-UWmAEFg"
-        },
-        {
           "id": "UC0CbUVRC1d1RvunYbp3w2qQ",
           "title": "Lahore News HD",
           "description": "Welcome to the Official YouTube Channel of Lahore News HD by Dunya Media Group!\n\nStay informed with the latest news, bre",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l_OtL7hx23HAh4sLCulRWKXd0VdYHhCV7Ov-eCRL_vKd4=s88-c-k-c0x00ffffff-no-rj",
           "subscribers": 2650000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC0CbUVRC1d1RvunYbp3w2qQ"
-        },
-        {
-          "id": "UCKZGcrxRAhdUi58Mdr565mw",
-          "title": "African Diaspora News Channel",
-          "description": "The African Diaspora News Channel delivers original news commentary and cultural analysis created by real journalists ac",
-          "thumbnail": "https://yt3.ggpht.com/lzZw-LTA_1RN1gfxgBgqDusutn3cHQnVH5M97wLUbEK5u3JKoeK311cEJSql6wg2ssCXDNLc=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1930000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCKZGcrxRAhdUi58Mdr565mw"
         },
         {
           "id": "UCDvJcb8Adv-_bOrtnRLmiDw",
@@ -272,6 +264,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBnQF4yu8du8ypDFnqUDlwA"
         },
         {
+          "id": "UCDrLGkZTcNCshOLiKi5NtEw",
+          "title": "WGN News",
+          "description": "WGN-TV brings you the latest Chicago sports, weather, and news from Chicago's Very Own.\n\nWGN-TV, whose call letters are ",
+          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mVS4XzzV7QbxQvTu1mKPM3gePfA7ng1p41dlziK-QJEYs=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 712000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCDrLGkZTcNCshOLiKi5NtEw"
+        },
+        {
           "id": "UCueJOS3ZjWyTtRU9bnx9XFw",
           "title": "WREG News Channel 3",
           "description": "",
@@ -284,7 +284,7 @@
           "title": "Nippon Television News Japan",
           "description": "NIPPON TV NEWS 24 JAPAN is the news of Nippon Television (NTV), Japan's leading and oldest commercial broadcast network ",
           "thumbnail": "https://yt3.ggpht.com/Fno737RV6PyXzsCN1BVAbtBHLo76FueLJZrLRnMJFPkA-0PdLucQcx97EP2RGT3rvwpBo0MwQw=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 251000,
+          "subscribers": 252000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCJD2Br_xC-3vY4nkJ9YPYDA"
         },
         {
@@ -322,7 +322,7 @@
           "title": "Prasadtechintelugu",
           "description": "Technology , Smartphone Reviews , Unboxing Gadgets , Electronics , Gadget Reviews, Tech videos, Tech Q&A , Technews\nWelc",
           "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lruRqXcu0HALPqtLYA2bOuxiPWRgD6Gn389lG5BgVN2fw=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 5230000,
+          "subscribers": 5240000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCb-xXZ7ltTvrh9C6DgB9H-Q"
         },
         {
@@ -334,12 +334,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy0tKL1T7wFoYcxCe0xjN6Q"
         },
         {
-          "id": "UCUuvZ0skL2WYZ3rhPMZbfdA",
-          "title": "Brick Technology",
-          "description": "I push LEGO to its limits\n\nQ: Where to buy Lego parts?\nA: Bricklink\n\nQ: Do you provide instructions / part lists?\nA: Unf",
-          "thumbnail": "https://yt3.ggpht.com/7QMRvHdlzbb-ZggL_a0Qq0GBLZDw9yQJyxpdQRG34UNBnGPK7ehEWe74QDfxkbq8PCSc8XuBmg=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 2710000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUuvZ0skL2WYZ3rhPMZbfdA"
+          "id": "UCeeFfhMcJa1kjtfZAGskOCA",
+          "title": "TechLinked",
+          "description": "TechLinked keeps you up to date with a fast, funny roundup of the latest tech news every Monday, Wednesday, and Friday.\n",
+          "thumbnail": "https://yt3.ggpht.com/_7NuLsyaCWL63spCS74vy7RGd8s5cwx0FATJTvEeew3OH5d7TuD9hGcxbrhoYcMFT4mBxaJm=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 1980000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCeeFfhMcJa1kjtfZAGskOCA"
         },
         {
           "id": "UCKWaEZ-_VweaEx1j62do_vQ",
@@ -514,6 +514,14 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChXi_PlJkRMPYFQBOJ3MpxA"
         },
         {
+          "id": "UCo_IB5145EVNcf8hw1Kku7w",
+          "title": "The Game Theorists",
+          "description": "Hello Internet! Welcome to GAME THEORY! If you’re like us, then you’ve probably wondered about the secrets hidden in you",
+          "thumbnail": "https://yt3.ggpht.com/gAJD51t1xvjXeUfbG2UfDFvrAYGrku5Wsh0S5IwVfCaDUBVV8F9FOGJ8XMLo_nXKVez08QPPxw=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 19600000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo_IB5145EVNcf8hw1Kku7w"
+        },
+        {
           "id": "UC6VcWc1rAoWdBCM0JxrRQ3A",
           "title": "Rockstar Games",
           "description": "The official home of Rockstar Games on YouTube \n",
@@ -530,36 +538,12 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6zzlBIwNS9GJZZ3rBx_WhQ"
         },
         {
-          "id": "UCe--4YIC6r3rbXbNykocCrg",
-          "title": "Selena Gaming",
-          "description": "Selena Gaming Channel is a channel that upload gameplay video . we have so many kind of gameplay like funny, noob, best ",
-          "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m29Phq2mNKTkD55nidmqNg5fcsqL6lXVwKTm3qhTE3xbc=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1850000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCe--4YIC6r3rbXbNykocCrg"
-        },
-        {
           "id": "UCo0NaLsgPT6JrQLQGecpMyw",
           "title": "G for Gaming",
           "description": "hey friends :) \nwelcome to our GAMiNG CHANNEL!!\n\ni'm Adley if you didn't know.. i make fun videos with my family on my m",
           "thumbnail": "https://yt3.ggpht.com/-KsxucaRVU1rQ-LnmEgUz1Lk_jcT2gV2KY-xNXcd5ZJfCaOerd3h-cZMTBZv_4FS4lIhdNasag=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1660000,
+          "subscribers": 1670000,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCo0NaLsgPT6JrQLQGecpMyw"
-        },
-        {
-          "id": "UCtK0x6gbsmSsxT8jS31UPAw",
-          "title": "Carmi Games",
-          "description": "Carmi Games, es creadora de historias de Roblox. Son aventuras de sus personajes hechas para entretenimiento de sus susc",
-          "thumbnail": "https://yt3.ggpht.com/5x9yQxP4AiHFxd2hyzMOT2gBOgqQteEhOpk4J-rtctIZaaqnB9rxY5EHiqWbxPrJF44gsSBQXQ=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1660000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtK0x6gbsmSsxT8jS31UPAw"
-        },
-        {
-          "id": "UCUYuhIresv9FcAakz3nUy7A",
-          "title": "BANG BOY GAMING",
-          "description": "CHANNEL BANG BOY GAMING NOT FOR KIDS MEMAINKAN SEMUA GAME ROBLOX GAME ROBLOX BROOKHAVEN ROLEPLAY, ROBLOX SIMULATOR, ROBL",
-          "thumbnail": "https://yt3.ggpht.com/NEM6FjDJ3ffmnjG_dAKwHzcfm9lvgnmq5h3EniBYPZHjNOqDdHPZkKGipdTIQw1nw0cTrhUT=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 1600000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCUYuhIresv9FcAakz3nUy7A"
         },
         {
           "id": "UC-zjH-e5XBzMpy_VtwIGRxQ",
@@ -578,12 +562,28 @@
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCQaHAfz9GqhaKeBvRwnjUQA"
         },
         {
-          "id": "UCFf-W6lKu-bUNkvbwbaHkHQ",
-          "title": "Mpnub Gaming",
-          "description": "Selamat datang di mpnub gaming! Channel ini berisi konten GTA 5 Indonesia dengan gaya cinematic, story-driven, dan aksi ",
-          "thumbnail": "https://yt3.ggpht.com/6SD7mlzFiIYFn0MVb5ogKvXJrs9OU4lHmZK7ZdBW4bRcRAVZTJ7DFZjCalisEykphrkSsXgBsw=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 556000,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCFf-W6lKu-bUNkvbwbaHkHQ"
+          "id": "UCltUcam72sZccQxDxlqAllQ",
+          "title": "Riot Games Music",
+          "description": "play. watch. listen. repeat.\n",
+          "thumbnail": "https://yt3.ggpht.com/a3aPJMGnqcmEPxdKRmMOvnITfxDpDWj8eluZzghmG60FPE2pv_HAYxMuilTN06biBs3LWkNU_YI=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 832000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCltUcam72sZccQxDxlqAllQ"
+        },
+        {
+          "id": "UChMTNS2hewpHnDymgySdRxA",
+          "title": "ONE COIN GAMING",
+          "description": "",
+          "thumbnail": "https://yt3.ggpht.com/O_Ei2yCLKM0RqC8dWpixOrQDHSRiMnuFHjdIfbPPHePmJemC--lWMvQSpJ0QWPCGuXbdhfiv=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 244000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChMTNS2hewpHnDymgySdRxA"
+        },
+        {
+          "id": "UCrTutkkfXP3fyQ_RPUqIZTg",
+          "title": "Samrat Gaming ",
+          "description": "Hey everyone, welcome to Samrat Gaming War! ❤️\n\nIf you love intense survival gameplay, heart-pounding horror games, and ",
+          "thumbnail": "https://yt3.ggpht.com/JNVzwTQdpKe55EOGy6SsfXPXhg8__L-Dq1HuXH1CGVUW9LiMTRtrWV9BGtZ3ELt80EMuSa5wjA=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 150000,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrTutkkfXP3fyQ_RPUqIZTg"
         },
         {
           "id": "UCc0NYEx8EwGNw0czQTv0GFw",
@@ -598,7 +598,7 @@
           "title": "Nagzz Games",
           "description": "All my gaming challenges, Let's plays, speedruns, collabs and more.  Live on Twitch Monday - Friday",
           "thumbnail": "https://yt3.ggpht.com/-Ef36z7zjSRzZkF0QlUSe-EGEkPa04cKgozXaCT6fscwlmn6miaSYY8FTdHerKJAHv2sMhFA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 26200,
+          "subscribers": 26300,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCtaoFnQaC9Fnz0FH7hwFU2w"
         }
       ]
@@ -692,16 +692,16 @@
           "title": "Brent Johnson Milkshakes Pod | Investing • Finance",
           "description": "The Dollar Milkshake Theory, an idea created by Brent Johnson of Santiago Capital to explain the role of the U.S. Dollar",
           "thumbnail": "https://yt3.ggpht.com/BzyWzth6PsGAZFh0yZV7cO9FLWOjVzOavoOzXsdGr4fvQphkNtJZpMV0EOb-ev1MthJXyGHq2w=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 40700,
+          "subscribers": 41100,
           "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UChvlmVy6Q0a9uC1jRFRpp8Q"
         },
         {
-          "id": "UCy6SA_uWagd1x7-jsgXvFKA",
-          "title": "Invest Finance",
-          "description": "",
-          "thumbnail": "https://yt3.ggpht.com/rmIUvwj8i9m39k1m_eFhFHsV5dZ4GpZ-grt42zPDCPFngMEqG56Zph-tMXTTjR-dZr8B82w9JA=s88-c-k-c0x00ffffff-no-rj",
-          "subscribers": 918,
-          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCy6SA_uWagd1x7-jsgXvFKA"
+          "id": "UCED-YOnHyI2LXJg3shRMx0w",
+          "title": "Peak Financial Investing ",
+          "description": "Are you tired of feeling like your investment advisor is not fully aligned with your interests? Are you looking for a mo",
+          "thumbnail": "https://yt3.ggpht.com/0OrO5aIKXCmwNVznv1qjcw3IQnWqy_-1MYRnpZJ-lipdYa5INa8JW_YyUR3B84X0JdNFjHjO-ec=s88-c-k-c0x00ffffff-no-rj",
+          "subscribers": 14100,
+          "feedUrl": "https://www.youtube.com/feeds/videos.xml?channel_id=UCED-YOnHyI2LXJg3shRMx0w"
         }
       ]
     }
